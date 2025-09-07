@@ -15,4 +15,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_bronco.mk
+    $(LOCAL_DIR)/lmodroid_bronco.mk
